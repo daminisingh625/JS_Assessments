@@ -1,0 +1,27 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+}
+.container{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 4rem;
+}
+button{
+  color: white;
+  border: none;
+  font-size: larger;
+  height: 5rem;
+  width:  12rem;
+  border-radius: 2rem;
+  background: linear-gradient(rgb(220, 94, 115), rgb(65, 65, 131));
+}
